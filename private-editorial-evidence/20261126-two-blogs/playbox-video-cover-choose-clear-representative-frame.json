@@ -1,0 +1,53 @@
+{
+  "domain": "playboxai.fun",
+  "slug": "playbox-video-cover-choose-clear-representative-frame",
+  "order": 9,
+  "reviewedAt": "2026-11-26T10:48:25.287Z",
+  "factsCheckedAt": "2026-11-26T10:48:25.287Z",
+  "contentSha256": "43b62b4be365afe49446a945269c0320a1995813a0412f461ec233bb554d0b0f",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-10T16:19:48.000Z",
+  "readerQuestion": "How do I avoid using an awkward first frame as the preview for an otherwise useful clip?",
+  "applicableClaims": [
+    {
+      "name": "Playbox official terms",
+      "url": "https://www.playbox.com/terms-and-conditions",
+      "note": "Read sections 1,2,4: every upload must depict the adult uploader as sole subject, rights alone do not authorize other people. No photo uploaded; all editorial illustrations are independent fictional artwork, not input examples or tested results.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1151view4"
+    },
+    {
+      "name": "Adobe Premiere Help: export a still frame",
+      "url": "https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/export-a-still-frame.html",
+      "note": "Read January 7 frame selection/playhead, Export Frame and name/format/destination. External-editor route, no Playbox-native cover feature or actual export claimed.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1152search0;turn1153view0;turn1154view0"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-two-blogs-per-site/sites/playboxai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-playbox-video-cover-choose-clear-representative-frame.webp",
+    "sha256": "bae6d963645b5a39f3592ddc06f5e54099edd71b8aa840c8cbdc547370dc51c5",
+    "originalPngSha256": "2231a13a7b0d5ab787582ca214429e02596ac50e53521d6b775e17fbb0f70d62",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "An original adult fictional woman in an opaque coral one-piece swimsuit holds a closed cream parasol, with three small illustrative frame prints and a highlighted middle choice.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Inspect several moments, select a representative sharp frame and export a separate still only where your editor and destination support that workflow.",
+    "wordCount": 358,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "How do I avoid using an awkward first frame as the preview for an otherwise useful clip?",
+      "independentValue": "Inspect several moments, select a representative sharp frame and export a separate still only where your editor and destination support that workflow.",
+      "image": "An original adult fictional woman in an opaque coral one-piece swimsuit holds a closed cream parasol, with three small illustrative frame prints and a highlighted middle choice.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

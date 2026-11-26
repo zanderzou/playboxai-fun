@@ -1,0 +1,53 @@
+{
+  "domain": "playboxai.fun",
+  "slug": "playbox-slower-playback-not-new-video-action",
+  "order": 10,
+  "reviewedAt": "2026-11-26T10:48:25.287Z",
+  "factsCheckedAt": "2026-11-26T10:48:25.287Z",
+  "contentSha256": "4a71d93a25600e7e42c5f0c09b54fab5a66be5b70a5edfc0ae67158e4dfbb5f0",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-17T16:19:48.000Z",
+  "readerQuestion": "Can slowing a short clip make it a longer scene without generating new movement?",
+  "applicableClaims": [
+    {
+      "name": "Playbox official terms",
+      "url": "https://www.playbox.com/terms-and-conditions",
+      "note": "Read sections 1,2,4: every upload must depict the adult uploader as sole subject, rights alone do not authorize other people. No photo uploaded; all editorial illustrations are independent fictional artwork, not input examples or tested results.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1151view4"
+    },
+    {
+      "name": "Adobe Express Help: create and edit videos",
+      "url": "https://helpx.adobe.com/express/web/video-creation-and-editing/create-videos/video.html",
+      "note": "Read April 24 scene selection and more-menu speed adjustment, download; external editor only. Half-speed duration arithmetic is an original mathematical example, not generation or interpolation proof.",
+      "observedOn": "2026-11-26",
+      "webRecord": "turn1154search0;turn1155view0;turn1156view0"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-two-blogs-per-site/sites/playboxai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-playbox-slower-playback-not-new-video-action.webp",
+    "sha256": "cc2c4a61342cb735e599323d8f826050ec3ae61033d11c3b4f6d75da9a6f0865",
+    "originalPngSha256": "828653d77b7fb22fe8f26449990951e0ec1bc31113c6c73d3b0afbd41c5718cb",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "Three original editorial panels show an adult fictional woman lifting a closed red fan, with separate short and long ribbons representing different timing.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Separate retiming from extension, check the simple duration arithmetic and inspect motion and audio in the actual delivery copy.",
+    "wordCount": 366,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "Can slowing a short clip make it a longer scene without generating new movement?",
+      "independentValue": "Separate retiming from extension, check the simple duration arithmetic and inspect motion and audio in the actual delivery copy.",
+      "image": "Three original editorial panels show an adult fictional woman lifting a closed red fan, with separate short and long ribbons representing different timing.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

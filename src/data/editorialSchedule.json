@@ -216,6 +216,56 @@
           "https://www.playbox.com/terms-and-conditions"
         ]
       ]
+    },
+    {
+      "order": 9,
+      "slug": "playbox-video-cover-choose-clear-representative-frame",
+      "title": "Choose a Clear Cover Frame for Your Playbox Clip",
+      "readerQuestion": "How do I avoid using an awkward first frame as the preview for an otherwise useful clip?",
+      "releaseAt": "2026-12-10T16:19:48.000Z",
+      "notBefore": "2026-12-10T16:19:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-26",
+      "reviewedSha256": "43b62b4be365afe49446a945269c0320a1995813a0412f461ec233bb554d0b0f",
+      "wordCount": 358,
+      "editorialIntent": "Inspect several moments, select a representative sharp frame and export a separate still only where your editor and destination support that workflow.",
+      "sources": [
+        [
+          "Playbox official terms",
+          "https://www.playbox.com/terms-and-conditions"
+        ],
+        [
+          "Adobe Premiere Help: export a still frame",
+          "https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/export-a-still-frame.html"
+        ]
+      ]
+    },
+    {
+      "order": 10,
+      "slug": "playbox-slower-playback-not-new-video-action",
+      "title": "Slower Playback Changes Timing, Not the Action in a Playbox Clip",
+      "readerQuestion": "Can slowing a short clip make it a longer scene without generating new movement?",
+      "releaseAt": "2026-12-17T16:19:48.000Z",
+      "notBefore": "2026-12-17T16:19:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-26",
+      "reviewedSha256": "4a71d93a25600e7e42c5f0c09b54fab5a66be5b70a5edfc0ae67158e4dfbb5f0",
+      "wordCount": 366,
+      "editorialIntent": "Separate retiming from extension, check the simple duration arithmetic and inspect motion and audio in the actual delivery copy.",
+      "sources": [
+        [
+          "Playbox official terms",
+          "https://www.playbox.com/terms-and-conditions"
+        ],
+        [
+          "Adobe Express Help: create and edit videos",
+          "https://helpx.adobe.com/express/web/video-creation-and-editing/create-videos/video.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,
