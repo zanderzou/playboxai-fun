@@ -2,7 +2,7 @@
 title: "Choose a Clear Cover Frame for Your Playbox Clip"
 description: "Inspect several moments, select a representative sharp frame and export a separate still only where your editor and destination support that workflow."
 publishDate: "2026-12-11"
-updatedDate: "2026-12-11"
+updatedDate: "2026-11-26"
 category: "Practical Guides"
 readTime: "2 min read"
 answer: "Inspect several moments, select a representative sharp frame and export a separate still only where your editor and destination support that workflow."

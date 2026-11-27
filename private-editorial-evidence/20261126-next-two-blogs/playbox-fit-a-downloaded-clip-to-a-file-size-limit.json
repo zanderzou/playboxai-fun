@@ -1,0 +1,60 @@
+{
+  "domain": "playboxai.fun",
+  "slug": "playbox-fit-a-downloaded-clip-to-a-file-size-limit",
+  "order": 12,
+  "reviewedAt": "2026-11-27T01:13:27.514Z",
+  "factsCheckedAt": "2026-11-27T01:13:27.514Z",
+  "contentSha256": "ef8bb64ca15e92f237cc3c70273bb2319ecff43d3783a6e4aada7382a1585772",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-31T16:19:48.000Z",
+  "readerQuestion": "How can I estimate a smaller export and confirm that it fits the destination’s upload limit?",
+  "applicableClaims": [
+    {
+      "name": "Playbox Terms of Use",
+      "url": "https://www.playbox.com/terms-and-conditions",
+      "note": "Read sections 2 and 4.1: adult account holder must be the sole depicted subject and control needed rights. Section 5 describes variable AI outputs. No account use, Playbox footage or real-person upload involved in the local synthetic examples.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1203view3; turn1227view5"
+    },
+    {
+      "name": "FFmpeg documentation: Streamcopy and stream selection",
+      "url": "https://ffmpeg.org/ffmpeg.html",
+      "note": "Read streamcopy, mapping, output -an and encoding options. Verified local commands against a synthetic 12-second H.264/AAC file, including first-video-only conversion, equal decoded hashes in the silent copy and the byte count of a second encode. Internal proof: batch-15-evidence/clip-review.json.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1227view3; turn1227view7"
+    },
+    {
+      "name": "ffprobe documentation: stream and format entries",
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "note": "Read -show_entries for codec_type, duration and size. Exact synthetic ffprobe outputs and file hashes saved in batch-15-evidence/clip-review.json.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1227view8"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-next-two-blogs-per-site/sites/playboxai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-playbox-fit-a-downloaded-clip-to-a-file-size-limit.webp",
+    "sha256": "a43718714ce3c5b2e0687d3e1eb4f7cee4c16efe1585440e3aff50e7787145ef",
+    "originalPngSha256": "b6c835339ae3cd0bacdaccc0ae134a3ae1fc5b0ad6f27c166df9aec76ece6565",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "Fictional editor putting short film strips in the smaller compartment of an archival box.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Convert the destination’s byte limit to a bitrate budget, reserve room for audio and overhead, and check the exported file.",
+    "wordCount": 234,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "How can I estimate a smaller export and confirm that it fits the destination’s upload limit?",
+      "independentValue": "Convert the destination’s byte limit to a bitrate budget, reserve room for audio and overhead, and check the exported file.",
+      "image": "Fictional editor putting short film strips in the smaller compartment of an archival box.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

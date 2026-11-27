@@ -1,0 +1,60 @@
+{
+  "domain": "playboxai.fun",
+  "slug": "playbox-downloaded-clip-make-a-silent-copy-locally",
+  "order": 11,
+  "reviewedAt": "2026-11-27T01:13:27.514Z",
+  "factsCheckedAt": "2026-11-27T01:13:27.514Z",
+  "contentSha256": "05798fa896866fd9046ddf9b197bd3760b27172a0ae404a8db63cf847fa048ae",
+  "reviewStandard": "portfolio-basic-quality-20261027",
+  "releaseAt": "2026-12-24T16:19:48.000Z",
+  "readerQuestion": "How can I remove sound from a downloaded personal clip and keep the original?",
+  "applicableClaims": [
+    {
+      "name": "Playbox Terms of Use",
+      "url": "https://www.playbox.com/terms-and-conditions",
+      "note": "Read sections 2 and 4.1: adult account holder must be the sole depicted subject and control needed rights. Section 5 describes variable AI outputs. No account use, Playbox footage or real-person upload involved in the local synthetic examples.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1203view3; turn1227view5"
+    },
+    {
+      "name": "FFmpeg documentation: Streamcopy and stream selection",
+      "url": "https://ffmpeg.org/ffmpeg.html",
+      "note": "Read streamcopy, mapping, output -an and encoding options. Verified local commands against a synthetic 12-second H.264/AAC file, including first-video-only conversion, equal decoded hashes in the silent copy and the byte count of a second encode. Internal proof: batch-15-evidence/clip-review.json.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1227view3; turn1227view7"
+    },
+    {
+      "name": "ffprobe documentation: stream and format entries",
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "note": "Read -show_entries for codec_type, duration and size. Exact synthetic ffprobe outputs and file hashes saved in batch-15-evidence/clip-review.json.",
+      "observedOn": "2026-11-27",
+      "webRecord": "turn1227view8"
+    }
+  ],
+  "exampleType": "Original illustrative guidance, not an unperformed product test",
+  "proofOfExistingPublicPrefix": "research/prepublish-tested-seo-20261023/runs/2026-11-26-next-two-blogs-per-site/sites/playboxai.fun/baseline.json",
+  "illustration": {
+    "path": "public/assets/editorial-playbox-downloaded-clip-make-a-silent-copy-locally.webp",
+    "sha256": "283a765c3dad5ba7de1073e97f9eb3079c1cd963c7ee585ac8d7938b372b8a8c",
+    "originalPngSha256": "4dda649263bf1ea372681c477b07402cd26bc8615f25a877f92053705b3d75a5",
+    "width": 1672,
+    "height": 941,
+    "type": "Original imagegen editorial artwork",
+    "alt": "Fictional editor at a display with headphones beside a mounted film frame.",
+    "deliveryConversion": "WebP quality 92; original dimensions retained; no content alteration",
+    "visuallyReviewed": true
+  },
+  "editorialReview": {
+    "readerAction": "Write a separate video-only file, inspect its streams and confirm the intended copy opens before sharing it.",
+    "wordCount": 224,
+    "sourceLinksKeptInPrivateEvidence": true,
+    "factBasis": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed.",
+    "reviewBasis": {
+      "intent": "How can I remove sound from a downloaded personal clip and keep the original?",
+      "independentValue": "Write a separate video-only file, inspect its streams and confirm the intended copy opens before sharing it.",
+      "image": "Fictional editor at a display with headphones beside a mounted film frame.",
+      "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
+      "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
+    }
+  }
+}

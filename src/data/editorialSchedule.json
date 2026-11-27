@@ -228,7 +228,7 @@
       "approved": true,
       "status": "editorially-reviewed",
       "sourcesCheckedAt": "2026-11-26",
-      "reviewedSha256": "43b62b4be365afe49446a945269c0320a1995813a0412f461ec233bb554d0b0f",
+      "reviewedSha256": "670d083d5f2e12b4d522465c3c9174efb29c364d7999462ca2a8c6ad552770dc",
       "wordCount": 358,
       "editorialIntent": "Inspect several moments, select a representative sharp frame and export a separate still only where your editor and destination support that workflow.",
       "sources": [
@@ -253,7 +253,7 @@
       "approved": true,
       "status": "editorially-reviewed",
       "sourcesCheckedAt": "2026-11-26",
-      "reviewedSha256": "4a71d93a25600e7e42c5f0c09b54fab5a66be5b70a5edfc0ae67158e4dfbb5f0",
+      "reviewedSha256": "34c22a41cadcd22a42432d609c2a669e4945a2f330b303c8273bea0fa40a5395",
       "wordCount": 366,
       "editorialIntent": "Separate retiming from extension, check the simple duration arithmetic and inspect motion and audio in the actual delivery copy.",
       "sources": [
@@ -264,6 +264,64 @@
         [
           "Adobe Express Help: create and edit videos",
           "https://helpx.adobe.com/express/web/video-creation-and-editing/create-videos/video.html"
+        ]
+      ]
+    },
+    {
+      "order": 11,
+      "slug": "playbox-downloaded-clip-make-a-silent-copy-locally",
+      "title": "Make a Silent Copy of a Downloaded Playbox Clip",
+      "readerQuestion": "How can I remove sound from a downloaded personal clip and keep the original?",
+      "releaseAt": "2026-12-24T16:19:48.000Z",
+      "notBefore": "2026-12-24T16:19:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-27",
+      "reviewedSha256": "05798fa896866fd9046ddf9b197bd3760b27172a0ae404a8db63cf847fa048ae",
+      "wordCount": 224,
+      "editorialIntent": "Write a separate video-only file, inspect its streams and confirm the intended copy opens before sharing it.",
+      "sources": [
+        [
+          "Playbox Terms of Use",
+          "https://www.playbox.com/terms-and-conditions"
+        ],
+        [
+          "FFmpeg documentation: Streamcopy and stream selection",
+          "https://ffmpeg.org/ffmpeg.html"
+        ],
+        [
+          "ffprobe documentation: stream and format entries",
+          "https://ffmpeg.org/ffprobe.html"
+        ]
+      ]
+    },
+    {
+      "order": 12,
+      "slug": "playbox-fit-a-downloaded-clip-to-a-file-size-limit",
+      "title": "Fit a Downloaded Playbox Clip to a File-Size Limit",
+      "readerQuestion": "How can I estimate a smaller export and confirm that it fits the destination’s upload limit?",
+      "releaseAt": "2026-12-31T16:19:48.000Z",
+      "notBefore": "2026-12-31T16:19:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-11-27",
+      "reviewedSha256": "ef8bb64ca15e92f237cc3c70273bb2319ecff43d3783a6e4aada7382a1585772",
+      "wordCount": 234,
+      "editorialIntent": "Convert the destination’s byte limit to a bitrate budget, reserve room for audio and overhead, and check the exported file.",
+      "sources": [
+        [
+          "Playbox Terms of Use",
+          "https://www.playbox.com/terms-and-conditions"
+        ],
+        [
+          "FFmpeg documentation: Streamcopy and stream selection",
+          "https://ffmpeg.org/ffmpeg.html"
+        ],
+        [
+          "ffprobe documentation: stream and format entries",
+          "https://ffmpeg.org/ffprobe.html"
         ]
       ]
     }

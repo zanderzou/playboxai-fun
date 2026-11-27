@@ -373,7 +373,7 @@
       "order": 9,
       "releaseAt": "2026-12-10T16:19:48.000Z",
       "activationAt": "2026-12-10T16:19:48.000Z",
-      "contentSha256": "43b62b4be365afe49446a945269c0320a1995813a0412f461ec233bb554d0b0f",
+      "contentSha256": "670d083d5f2e12b4d522465c3c9174efb29c364d7999462ca2a8c6ad552770dc",
       "skill": {
         "name": "write-tested-seo",
         "version": "1.5"
@@ -401,7 +401,7 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/playbox-video-cover-choose-clear-representative-frame.json",
-              "sha256": "fa29675595c6ef1904c6b340188c2c8b3cf0b2931ecf90cb2235a4cfa39cd6f5"
+              "sha256": "38454974d6e5e600c64d4b7679ca35c4e2a7817c3308287322fe275fa1c77f30"
             }
           ]
         },
@@ -416,13 +416,13 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/playbox-video-cover-choose-clear-representative-frame.json",
-              "sha256": "fa29675595c6ef1904c6b340188c2c8b3cf0b2931ecf90cb2235a4cfa39cd6f5"
+              "sha256": "38454974d6e5e600c64d4b7679ca35c4e2a7817c3308287322fe275fa1c77f30"
             }
           ]
         }
       ],
       "observations": [],
-      "certificateDigest": "0ad0839b220a6ba15026cce3efd2637f1dea05213813445bfade10791d2fc9a3"
+      "certificateDigest": "88e9df8b6c75281314c0a74bae070ce44c9905062617176a91e07cf2e98d4a3f"
     },
     "playbox-slower-playback-not-new-video-action": {
       "schemaVersion": 1,
@@ -431,7 +431,7 @@
       "order": 10,
       "releaseAt": "2026-12-17T16:19:48.000Z",
       "activationAt": "2026-12-17T16:19:48.000Z",
-      "contentSha256": "4a71d93a25600e7e42c5f0c09b54fab5a66be5b70a5edfc0ae67158e4dfbb5f0",
+      "contentSha256": "34c22a41cadcd22a42432d609c2a669e4945a2f330b303c8273bea0fa40a5395",
       "skill": {
         "name": "write-tested-seo",
         "version": "1.5"
@@ -459,7 +459,7 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/playbox-slower-playback-not-new-video-action.json",
-              "sha256": "97c2abbd939a348ebe4ebc2b00365509ca8b3ca2ca0545c9c85d6c72b94f82b3"
+              "sha256": "724419d9b1d4d6075af5a94a590dca552793914b98e7748019577ecefe23cf2d"
             }
           ]
         },
@@ -474,13 +474,177 @@
           "evidence": [
             {
               "path": "private-editorial-evidence/20261126-two-blogs/playbox-slower-playback-not-new-video-action.json",
-              "sha256": "97c2abbd939a348ebe4ebc2b00365509ca8b3ca2ca0545c9c85d6c72b94f82b3"
+              "sha256": "724419d9b1d4d6075af5a94a590dca552793914b98e7748019577ecefe23cf2d"
             }
           ]
         }
       ],
       "observations": [],
-      "certificateDigest": "297c0bd3e08e4e2a3bc16bfdb636801767002af2c8782f70255dbac989853a1c"
+      "certificateDigest": "c7a4b1d7beeb37e17f09fec9f00253f185332bc543f07e74d2e983bc3c441e99"
+    },
+    "playbox-downloaded-clip-make-a-silent-copy-locally": {
+      "schemaVersion": 1,
+      "domain": "playboxai.fun",
+      "slug": "playbox-downloaded-clip-make-a-silent-copy-locally",
+      "order": 11,
+      "releaseAt": "2026-12-24T16:19:48.000Z",
+      "activationAt": "2026-12-24T16:19:48.000Z",
+      "contentSha256": "05798fa896866fd9046ddf9b197bd3760b27172a0ae404a8db63cf847fa048ae",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-27T01:13:27.514Z",
+      "factsCheckedAt": "2026-11-27T01:13:27.514Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Playbox Terms of Use",
+          "url": "https://www.playbox.com/terms-and-conditions",
+          "note": "Read sections 2 and 4.1: adult account holder must be the sole depicted subject and control needed rights. Section 5 describes variable AI outputs. No account use, Playbox footage or real-person upload involved in the local synthetic examples.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1203view3; turn1227view5",
+          "checkedAt": "2026-11-27T01:13:27.514Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/playbox-downloaded-clip-make-a-silent-copy-locally.json",
+              "sha256": "455f2b38240140f2a034a5371863117ece0f73d6664fc473f3d527c016a48f5d"
+            }
+          ]
+        },
+        {
+          "name": "FFmpeg documentation: Streamcopy and stream selection",
+          "url": "https://ffmpeg.org/ffmpeg.html",
+          "note": "Read streamcopy, mapping, output -an and encoding options. Verified local commands against a synthetic 12-second H.264/AAC file, including first-video-only conversion, equal decoded hashes in the silent copy and the byte count of a second encode. Internal proof: batch-15-evidence/clip-review.json.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1227view3; turn1227view7",
+          "checkedAt": "2026-11-27T01:13:27.514Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/playbox-downloaded-clip-make-a-silent-copy-locally.json",
+              "sha256": "455f2b38240140f2a034a5371863117ece0f73d6664fc473f3d527c016a48f5d"
+            }
+          ]
+        },
+        {
+          "name": "ffprobe documentation: stream and format entries",
+          "url": "https://ffmpeg.org/ffprobe.html",
+          "note": "Read -show_entries for codec_type, duration and size. Exact synthetic ffprobe outputs and file hashes saved in batch-15-evidence/clip-review.json.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1227view8",
+          "checkedAt": "2026-11-27T01:13:27.514Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/playbox-downloaded-clip-make-a-silent-copy-locally.json",
+              "sha256": "455f2b38240140f2a034a5371863117ece0f73d6664fc473f3d527c016a48f5d"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "10aa99830dc1a1aaf3938dde64e756698e2c3e5df4811e59c991c2dc3afd50fc"
+    },
+    "playbox-fit-a-downloaded-clip-to-a-file-size-limit": {
+      "schemaVersion": 1,
+      "domain": "playboxai.fun",
+      "slug": "playbox-fit-a-downloaded-clip-to-a-file-size-limit",
+      "order": 12,
+      "releaseAt": "2026-12-31T16:19:48.000Z",
+      "activationAt": "2026-12-31T16:19:48.000Z",
+      "contentSha256": "ef8bb64ca15e92f237cc3c70273bb2319ecff43d3783a6e4aada7382a1585772",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-11-27T01:13:27.514Z",
+      "factsCheckedAt": "2026-11-27T01:13:27.514Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Relevant primary documents and explicitly illustrative examples. No product operation, performance or actual print test is claimed."
+      },
+      "officialSources": [
+        {
+          "name": "Playbox Terms of Use",
+          "url": "https://www.playbox.com/terms-and-conditions",
+          "note": "Read sections 2 and 4.1: adult account holder must be the sole depicted subject and control needed rights. Section 5 describes variable AI outputs. No account use, Playbox footage or real-person upload involved in the local synthetic examples.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1203view3; turn1227view5",
+          "checkedAt": "2026-11-27T01:13:27.514Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/playbox-fit-a-downloaded-clip-to-a-file-size-limit.json",
+              "sha256": "e7791377178aee83de3926f2d09697f6a04d777e007e13cb5a47aaf195d38c89"
+            }
+          ]
+        },
+        {
+          "name": "FFmpeg documentation: Streamcopy and stream selection",
+          "url": "https://ffmpeg.org/ffmpeg.html",
+          "note": "Read streamcopy, mapping, output -an and encoding options. Verified local commands against a synthetic 12-second H.264/AAC file, including first-video-only conversion, equal decoded hashes in the silent copy and the byte count of a second encode. Internal proof: batch-15-evidence/clip-review.json.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1227view3; turn1227view7",
+          "checkedAt": "2026-11-27T01:13:27.514Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/playbox-fit-a-downloaded-clip-to-a-file-size-limit.json",
+              "sha256": "e7791377178aee83de3926f2d09697f6a04d777e007e13cb5a47aaf195d38c89"
+            }
+          ]
+        },
+        {
+          "name": "ffprobe documentation: stream and format entries",
+          "url": "https://ffmpeg.org/ffprobe.html",
+          "note": "Read -show_entries for codec_type, duration and size. Exact synthetic ffprobe outputs and file hashes saved in batch-15-evidence/clip-review.json.",
+          "observedOn": "2026-11-27",
+          "webRecord": "turn1227view8",
+          "checkedAt": "2026-11-27T01:13:27.514Z",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261126-next-two-blogs/playbox-fit-a-downloaded-clip-to-a-file-size-limit.json",
+              "sha256": "e7791377178aee83de3926f2d09697f6a04d777e007e13cb5a47aaf195d38c89"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "389d64e235fa4d228e8d975ab60b93e120de6a63fdee272c8f6f16acacb88f6b"
+    }
+  },
+  "activationReceipts": {
+    "playbox-review-clip-before-sharing-visual-check": {
+      "domain": "playboxai.fun",
+      "slug": "playbox-review-clip-before-sharing-visual-check",
+      "releaseAt": "2026-11-26T16:19:48.000Z",
+      "activationAt": "2026-11-26T16:19:48.000Z",
+      "contentSha256": "87661a9cea6b32ce1c991b5b80743593ff843d77089aec5caa8c7d1874a6a2eb",
+      "certificateDigest": "74d0165fac7f63d0efbd5e1e35cec57cbd794552c5397ed377cad9f9565ce6b5",
+      "deployedAt": "2026-11-26T11:23:09.422095Z",
+      "productionVerifiedAt": "2026-11-27T00:56:50.583Z",
+      "evidence": [
+        {
+          "path": "private-editorial-evidence/20261127-activations/playbox-review-clip-before-sharing-visual-check.json",
+          "sha256": "229346c91f93464cb592a342be5abf7276a1265f8f4dca71131001e04526096e"
+        }
+      ]
     }
   }
 }

@@ -4,7 +4,7 @@
   "order": 9,
   "reviewedAt": "2026-11-26T10:48:25.287Z",
   "factsCheckedAt": "2026-11-26T10:48:25.287Z",
-  "contentSha256": "43b62b4be365afe49446a945269c0320a1995813a0412f461ec233bb554d0b0f",
+  "contentSha256": "670d083d5f2e12b4d522465c3c9174efb29c364d7999462ca2a8c6ad552770dc",
   "reviewStandard": "portfolio-basic-quality-20261027",
   "releaseAt": "2026-12-10T16:19:48.000Z",
   "readerQuestion": "How do I avoid using an awkward first frame as the preview for an otherwise useful clip?",
@@ -49,5 +49,12 @@
       "readability": "Individually edited answer-led prose and a bounded worked example; no copied brand-swap template.",
       "layout": "Pending complete-build desktop/mobile checks; separately required before deployment."
     }
+  },
+  "reviewDateCorrection": {
+    "checkedAt": "2026-11-27T01:13:34.026Z",
+    "originalVerifiedReviewDate": "2026-11-26",
+    "previousContentSha256": "43b62b4be365afe49446a945269c0320a1995813a0412f461ec233bb554d0b0f",
+    "previousCertificateDigest": "0ad0839b220a6ba15026cce3efd2637f1dea05213813445bfade10791d2fc9a3",
+    "change": "Use the real editorial review date in updatedDate. The published date, activation time, body, artwork, sources and previous review remain the same."
   }
 }

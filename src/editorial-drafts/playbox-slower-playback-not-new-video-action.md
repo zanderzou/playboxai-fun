@@ -2,7 +2,7 @@
 title: "Slower Playback Changes Timing, Not the Action in a Playbox Clip"
 description: "Separate retiming from extension, check the simple duration arithmetic and inspect motion and audio in the actual delivery copy."
 publishDate: "2026-12-18"
-updatedDate: "2026-12-18"
+updatedDate: "2026-11-26"
 category: "Practical Guides"
 readTime: "2 min read"
 answer: "Separate retiming from extension, check the simple duration arithmetic and inspect motion and audio in the actual delivery copy."
