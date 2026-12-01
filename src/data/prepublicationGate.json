@@ -627,6 +627,58 @@
       ],
       "observations": [],
       "certificateDigest": "389d64e235fa4d228e8d975ab60b93e120de6a63fdee272c8f6f16acacb88f6b"
+    },
+    "caption-a-downloaded-playbox-clip": {
+      "schemaVersion": 1,
+      "domain": "playboxai.fun",
+      "slug": "caption-a-downloaded-playbox-clip",
+      "order": 13,
+      "releaseAt": "2027-01-07T16:19:48.000Z",
+      "activationAt": "2027-01-07T16:19:48.000Z",
+      "contentSha256": "ef035fb6c36fb769aa7d1e18719e67afe8236840bcb2cdbcb181c50a41695a98",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-01T09:46:55.441Z",
+      "factsCheckedAt": "2026-12-01T09:46:55.441Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed original source-supported guidance and expressly illustrative examples."
+      },
+      "officialSources": [
+        {
+          "name": "w3.org — captions",
+          "url": "https://www.w3.org/WAI/media/av/captions/",
+          "checkedAt": "2026-12-01",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/caption-a-downloaded-playbox-clip.json",
+              "sha256": "6144d1469ed591030a8671e30c1ff2ffd2d9932a4f7bfc04b11950607e3dcba0"
+            }
+          ]
+        },
+        {
+          "name": "playbox.com — terms and conditions",
+          "url": "https://www.playbox.com/terms-and-conditions",
+          "checkedAt": "2026-12-01",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261201-weekly-guide/caption-a-downloaded-playbox-clip.json",
+              "sha256": "6144d1469ed591030a8671e30c1ff2ffd2d9932a4f7bfc04b11950607e3dcba0"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "c1e2569f0e23d1067e6343622b7f26cb6b0740b3bc6425c39c6c2ed5d75bd870"
     }
   },
   "activationReceipts": {

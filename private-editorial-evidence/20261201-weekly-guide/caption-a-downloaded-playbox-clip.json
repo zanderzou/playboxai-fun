@@ -1,0 +1,54 @@
+{
+  "domain": "playboxai.fun",
+  "slug": "caption-a-downloaded-playbox-clip",
+  "order": 13,
+  "releaseAt": "2027-01-07T16:19:48.000Z",
+  "reviewedAt": "2026-12-01T09:46:55.441Z",
+  "contentSha256": "ef035fb6c36fb769aa7d1e18719e67afe8236840bcb2cdbcb181c50a41695a98",
+  "readerTask": "Decide which sounds carry meaning, time a caption to the audible cue, and review the finished clip with the sound muted.",
+  "sources": [
+    {
+      "url": "https://www.w3.org/WAI/media/av/captions/",
+      "note": "W3C describes captions as timed text for meaningful speech and non-speech sounds, and recommends reviewing automatic captions.",
+      "checkedAt": "2026-12-01",
+      "name": "w3.org — captions"
+    },
+    {
+      "url": "https://www.playbox.com/terms-and-conditions",
+      "note": "PlayBox defines its own-image upload condition and the resulting video content.",
+      "checkedAt": "2026-12-01",
+      "name": "playbox.com — terms and conditions"
+    }
+  ],
+  "articleReview": {
+    "domain": "playboxai.fun",
+    "slug": "caption-a-downloaded-playbox-clip",
+    "guideSha256": "9fe39b1fd5fdc0f6b8989ab12406724309c49e7d83ab1a492b64525e8a96d517",
+    "scores": {
+      "intent": 5,
+      "facts": 4,
+      "value": 5,
+      "readability": 4
+    },
+    "notes": "Audible knock and delayed response produce time-specific caption cues. The example starts with a permitted downloaded clip.",
+    "checkedAt": "2026-12-01T09:08:45.871Z",
+    "sourceUrls": [
+      "https://www.w3.org/WAI/media/av/captions/",
+      "https://www.playbox.com/terms-and-conditions"
+    ],
+    "nearbyTopicsReviewed": [
+      "playbox-downloaded-clip-make-a-silent-copy-locally",
+      "playbox-fit-a-downloaded-clip-to-a-file-size-limit",
+      "playbox-compare-credits-with-one-clip"
+    ]
+  },
+  "illustration": {
+    "alt": "Two storyboard panels and a short timeline distinguish a knock at the door from the spoken line that follows.",
+    "sha256": "af975cbbb69f3edca9563a6ce768cd2d266168145a6d60951ceb5ba6f0a35901",
+    "path": "public/assets/editorial-caption-a-downloaded-playbox-clip.webp",
+    "review": "Visually inspected the final WebP on the numbered editorial proof sheet; alternative text describes the visible objects and action.",
+    "source": "C:\\Users\\zande\\.codex\\generated_images\\01a230bb-e188-7a61-8f40-3fb169231627\\exec-4874ac58-dfcb-434f-ab19-70d14d9dd0ee.png",
+    "checkedAt": "2026-12-01T09:27:52.214784+00:00"
+  },
+  "experienceClaims": "No account-level product test claimed."
+}

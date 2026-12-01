@@ -324,6 +324,31 @@
           "https://ffmpeg.org/ffprobe.html"
         ]
       ]
+    },
+    {
+      "order": 13,
+      "slug": "caption-a-downloaded-playbox-clip",
+      "title": "How to Caption a Downloaded PlayBox Clip",
+      "readerQuestion": "How to Caption a Downloaded PlayBox Clip",
+      "releaseAt": "2027-01-07T16:19:48.000Z",
+      "notBefore": "2027-01-07T16:19:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-01",
+      "reviewedSha256": "ef035fb6c36fb769aa7d1e18719e67afe8236840bcb2cdbcb181c50a41695a98",
+      "wordCount": 272,
+      "editorialIntent": "Decide which sounds carry meaning, time a caption to the audible cue, and review the finished clip with the sound muted.",
+      "sources": [
+        [
+          "w3.org — captions",
+          "https://www.w3.org/WAI/media/av/captions/"
+        ],
+        [
+          "playbox.com — terms and conditions",
+          "https://www.playbox.com/terms-and-conditions"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,
