@@ -6,6 +6,17 @@
 .language-options{position:absolute;inset-block-start:calc(100% + 9px);inset-inline-end:0;display:grid;min-width:190px;max-height:68vh;overflow:auto;padding:7px;border:1px solid rgba(119,189,255,.4);border-radius:8px;background:#071327;box-shadow:0 18px 40px #000a}
 .language-options a{padding:9px 11px;color:#e4edff;border-radius:5px;font-size:13px;text-decoration:none}
 .language-options a:hover,.language-options a[aria-current="page"]{background:#173462;color:#fff}
+@media (min-width: 1041px) {
+  .language-switch .language-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: start;
+    gap: 4px;
+    inline-size: 280px;
+    max-inline-size: calc(100vw - 36px);
+    max-block-size: min(68vh, calc(100dvh - 104px));
+    overscroll-behavior: contain;
+  }
+}
 .site-header{grid-template-columns:auto minmax(0,1fr) auto auto;gap:14px}
 .site-header nav{min-width:0;gap:clamp(8px,1.3vw,22px)}
 .site-header nav a{white-space:nowrap}
