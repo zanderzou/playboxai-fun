@@ -349,6 +349,31 @@
           "https://www.playbox.com/terms-and-conditions"
         ]
       ]
+    },
+    {
+      "order": 14,
+      "slug": "fit-or-crop-a-downloaded-playbox-clip-for-vertical",
+      "title": "Fit or Crop a Downloaded Playbox Clip Into a Vertical Frame",
+      "readerQuestion": "How do I put a landscape Playbox clip into a vertical video without losing an important part of the action?",
+      "releaseAt": "2027-01-14T16:19:48.000Z",
+      "notBefore": "2027-01-14T16:19:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-12",
+      "reviewedSha256": "bd826ba5175d4a25a1ffb959dff22aba8d0dea0961f358ade9cb115e104801c3",
+      "wordCount": 1034,
+      "editorialIntent": "Make a local vertical copy of a Playbox video, compare a fitted canvas with a crop, and review the full movement before exporting.",
+      "sources": [
+        [
+          "Adobe Premiere Help: Transform effects",
+          "https://helpx.adobe.com/premiere/desktop/add-video-effects/effects-and-transitions-library/transform-effects.html"
+        ],
+        [
+          "Adobe Premiere Help: Auto Reframe overview",
+          "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/auto-reframe-overview.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

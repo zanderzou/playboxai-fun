@@ -1,0 +1,49 @@
+{
+  "domain": "playboxai.fun",
+  "slug": "fit-or-crop-a-downloaded-playbox-clip-for-vertical",
+  "reviewedAt": "2026-12-12T03:22:03.843Z",
+  "releaseAt": "2027-01-14T16:19:48.000Z",
+  "contentSha256": "bd826ba5175d4a25a1ffb959dff22aba8d0dea0961f358ade9cb115e104801c3",
+  "bodyWords": 1034,
+  "sources": [
+    {
+      "name": "Adobe Premiere Help: Transform effects",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/effects-and-transitions-library/transform-effects.html",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Explains cropping, Fit and Fill, and proportional movement controls."
+    },
+    {
+      "name": "Adobe Premiere Help: Auto Reframe overview",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/auto-reframe-overview.html",
+      "checkedAt": "2026-12-12T00:00:00.000Z",
+      "supports": "Documents changing clip or sequence aspect ratio and output dimensions, and that local reframing is possible."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "intent": 5,
+    "facts": 4,
+    "value": 5,
+    "illustration": 4,
+    "readability": 4,
+    "readyForIntegration": 4,
+    "notes": "Original nonexplicit adult fashion illustration. Includes geometric ratio derivation and local synthetic fit/fill FFmpeg check. No restricted product account access or playback claim.",
+    "observation": {
+      "date": "2026-12-12",
+      "tool": "FFmpeg 9.0.1 with sharp sample verification, local",
+      "input": "Synthetic 1280x720 solid-colour source generated in memory.",
+      "steps": "Compared proportional fit with pad and proportionate fill with center crop, both to 360x640. Sampled middle x pixels at top, center, bottom of exported one-frame PNGs.",
+      "result": "Fit, 360x640, RGB samples 0/0/0, 48/204/48, 0/0/0. Fill, 360x640, all three samples 48/204/48.",
+      "limits": "Toy geometry and output check only, no actual Playbox clips or service use."
+    },
+    "wordCount": 1049
+  },
+  "readerTask": "How do I put a landscape Playbox clip into a vertical video without losing an important part of the action?",
+  "illustration": {
+    "path": "public/assets/editorial-fit-or-crop-a-downloaded-playbox-clip-for-vertical.webp",
+    "sha256": "a1637beae3db92a4640b0c79ea86d47377fe83cd43b1eea71fb045507b296fa0",
+    "alt": "Illustrated adult designer in a formal coat beside a table, shown as a fitted wide picture and as a tight portrait crop that excludes the table.",
+    "originalSha256": "606c71786cc20ba26d3081afeb310ee4533192be39110aa8207e299f25b4bde7"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

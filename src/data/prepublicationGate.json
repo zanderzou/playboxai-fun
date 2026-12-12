@@ -679,6 +679,60 @@
       ],
       "observations": [],
       "certificateDigest": "c1e2569f0e23d1067e6343622b7f26cb6b0740b3bc6425c39c6c2ed5d75bd870"
+    },
+    "fit-or-crop-a-downloaded-playbox-clip-for-vertical": {
+      "schemaVersion": 1,
+      "domain": "playboxai.fun",
+      "slug": "fit-or-crop-a-downloaded-playbox-clip-for-vertical",
+      "order": 14,
+      "releaseAt": "2027-01-14T16:19:48.000Z",
+      "activationAt": "2027-01-14T16:19:48.000Z",
+      "contentSha256": "bd826ba5175d4a25a1ffb959dff22aba8d0dea0961f358ade9cb115e104801c3",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-12T03:22:03.843Z",
+      "factsCheckedAt": "2026-12-12T03:22:03.843Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Adobe Premiere Help: Transform effects",
+          "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/effects-and-transitions-library/transform-effects.html",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Explains cropping, Fit and Fill, and proportional movement controls.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/fit-or-crop-a-downloaded-playbox-clip-for-vertical.json",
+              "sha256": "47163e78957ddcf8a9b37b2258a71beb2278fcfc35050ef4d9f01d93d4697485"
+            }
+          ]
+        },
+        {
+          "name": "Adobe Premiere Help: Auto Reframe overview",
+          "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/auto-reframe-overview.html",
+          "checkedAt": "2026-12-12T00:00:00.000Z",
+          "supports": "Documents changing clip or sequence aspect ratio and output dimensions, and that local reframing is possible.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261212-weekly-guide/fit-or-crop-a-downloaded-playbox-clip-for-vertical.json",
+              "sha256": "47163e78957ddcf8a9b37b2258a71beb2278fcfc35050ef4d9f01d93d4697485"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "9fb6dfac0be75936b6094295c805d3f7433db50f8d7d7c8c15162e7c642fbe14"
     }
   },
   "activationReceipts": {
