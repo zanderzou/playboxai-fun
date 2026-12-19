@@ -374,6 +374,31 @@
           "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/auto-reframe-overview.html"
         ]
       ]
+    },
+    {
+      "order": 15,
+      "slug": "playbox-cut-on-action",
+      "title": "Join Two PlayBox Clips With a Cut on Action",
+      "readerQuestion": "How do I join two PlayBox clips without repeating or skipping a gesture?",
+      "releaseAt": "2027-01-21T16:19:48.000Z",
+      "notBefore": "2027-01-21T16:19:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-19",
+      "reviewedSha256": "671fc861716b9360e025d539eaf76d5ec1e35b311ef0b88c85453261f79a26af",
+      "wordCount": 1078,
+      "editorialIntent": "Cut between two local PlayBox video files during a shared movement. Match direction, hand position and speed with a frame-by-frame example.",
+      "sources": [
+        [
+          "FFmpeg Filters Documentation",
+          "https://ffmpeg.org/ffmpeg-filters.html"
+        ],
+        [
+          "Digital video concepts - Media | MDN",
+          "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_concepts"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

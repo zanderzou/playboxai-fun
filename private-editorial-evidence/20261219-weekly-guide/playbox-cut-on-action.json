@@ -1,0 +1,35 @@
+{
+  "domain": "playboxai.fun",
+  "slug": "playbox-cut-on-action",
+  "reviewedAt": "2026-12-19T15:27:20.943Z",
+  "releaseAt": "2027-01-21T16:19:48.000Z",
+  "contentSha256": "671fc861716b9360e025d539eaf76d5ec1e35b311ef0b88c85453261f79a26af",
+  "bodyWords": 1078,
+  "sources": [
+    {
+      "name": "FFmpeg Filters Documentation",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "checkedAt": "2026-12-19T15:14:59.959Z",
+      "supports": "FFmpeg filter documentation covers trimming by frame and resetting timestamps."
+    },
+    {
+      "name": "Digital video concepts - Media | MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_concepts",
+      "checkedAt": "2026-12-19T15:15:16.108Z",
+      "supports": "MDN documents frames and frame rate. The worked case uses two hypothetical constant frame rate clips."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "The 24 fps example preserves the next distinct action and checks overlap. All editing is local, with no claim of in-product tools.",
+    "wordCount": 1078
+  },
+  "readerTask": "How do I join two PlayBox clips without repeating or skipping a gesture?",
+  "illustration": {
+    "path": "public/assets/editorial-playbox-cut-on-action.webp",
+    "sha256": "c3a050fe761a833d5add38b7ff49f4e17a40f7acfe43c46319c3163701cf5e22",
+    "alt": "Example cuts in a shot of a brass handle. The last frame of the first clip shows a half turn and the next continues it.",
+    "originalSha256": "89c513a0d0cea092d328b2b9a8e0e3ddaf5ef32454ff8e64c7482b1495fc47e3"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

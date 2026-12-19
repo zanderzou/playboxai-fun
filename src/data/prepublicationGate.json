@@ -733,6 +733,60 @@
       ],
       "observations": [],
       "certificateDigest": "9fb6dfac0be75936b6094295c805d3f7433db50f8d7d7c8c15162e7c642fbe14"
+    },
+    "playbox-cut-on-action": {
+      "schemaVersion": 1,
+      "domain": "playboxai.fun",
+      "slug": "playbox-cut-on-action",
+      "order": 15,
+      "releaseAt": "2027-01-21T16:19:48.000Z",
+      "activationAt": "2027-01-21T16:19:48.000Z",
+      "contentSha256": "671fc861716b9360e025d539eaf76d5ec1e35b311ef0b88c85453261f79a26af",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-19T15:27:20.943Z",
+      "factsCheckedAt": "2026-12-19T15:27:20.943Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "FFmpeg Filters Documentation",
+          "url": "https://ffmpeg.org/ffmpeg-filters.html",
+          "checkedAt": "2026-12-19T15:14:59.959Z",
+          "supports": "FFmpeg filter documentation covers trimming by frame and resetting timestamps.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/playbox-cut-on-action.json",
+              "sha256": "89e66f02dd87a6950f9e36b28d4413ab568bd5dd81b1388ec016f7d4324b06ba"
+            }
+          ]
+        },
+        {
+          "name": "Digital video concepts - Media | MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_concepts",
+          "checkedAt": "2026-12-19T15:15:16.108Z",
+          "supports": "MDN documents frames and frame rate. The worked case uses two hypothetical constant frame rate clips.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261219-weekly-guide/playbox-cut-on-action.json",
+              "sha256": "89e66f02dd87a6950f9e36b28d4413ab568bd5dd81b1388ec016f7d4324b06ba"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "3341329eadc127ef4e28aeed573658d5db99e5510bd078ac5009312559994f37"
     }
   },
   "activationReceipts": {
