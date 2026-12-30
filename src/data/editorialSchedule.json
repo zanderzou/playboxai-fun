@@ -399,6 +399,64 @@
           "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_concepts"
         ]
       ]
+    },
+    {
+      "order": 16,
+      "slug": "playbox-opening-title-timing",
+      "title": "Time a PlayBox Opening Title Around the First Gesture",
+      "readerQuestion": "Where should a title end when the first meaningful action starts almost immediately?",
+      "releaseAt": "2027-01-28T16:19:48.000Z",
+      "notBefore": "2027-01-28T16:19:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-30",
+      "reviewedSha256": "ee0330a28e0c692f4bfa7a58a14f184328dc32b7d02463f63bd96bac7058db31",
+      "wordCount": 1075,
+      "editorialIntent": "Finish the opening words before a hand moves. Work backward from a gesture, include the fade and protect a short PlayBox shot on mobile.",
+      "sources": [
+        [
+          "Adobe, Set overlay settings in Premiere",
+          "https://helpx.adobe.com/premiere/desktop/get-started/source-and-program-monitor-adjustments/set-overlay-settings.html"
+        ],
+        [
+          "W3C, Understanding Contrast Minimum",
+          "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum"
+        ],
+        [
+          "Shotcut, Keyboard Shortcut Reference",
+          "https://shotcut.org/howtos/keyboard-shortcuts/"
+        ]
+      ]
+    },
+    {
+      "order": 17,
+      "slug": "playbox-hard-cut-cross-dissolve-time",
+      "title": "Hard Cut or Dissolve? Show Time Passing in a PlayBox Edit",
+      "readerQuestion": "Which transition makes a jump forward in time clear without making two images look like one?",
+      "releaseAt": "2027-02-04T16:19:48.000Z",
+      "notBefore": "2027-02-04T16:19:48.000Z",
+      "language": "en",
+      "approved": true,
+      "status": "editorially-reviewed",
+      "sourcesCheckedAt": "2026-12-30",
+      "reviewedSha256": "4d74ef5b55bf44c557e1ca307e30246c82da2cf97c6df7c82d975d2898645c39",
+      "wordCount": 1060,
+      "editorialIntent": "Compare an instant change with a gradual blend between two PlayBox shots. Follow a half-painted sign into the evening without confusing the viewer.",
+      "sources": [
+        [
+          "Adobe, Video transitions",
+          "https://www.adobe.com/creativecloud/video/discover/video-transitions"
+        ],
+        [
+          "Adobe, Cross dissolves",
+          "https://www.adobe.com/uk/creativecloud/video/discover/video-cross-dissolve.html"
+        ],
+        [
+          "Adobe, Continuity editing in film",
+          "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html"
+        ]
+      ]
     }
   ],
   "baselinePhase": 1,

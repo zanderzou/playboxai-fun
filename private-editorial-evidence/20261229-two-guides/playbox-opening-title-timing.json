@@ -1,0 +1,41 @@
+{
+  "domain": "playboxai.fun",
+  "slug": "playbox-opening-title-timing",
+  "reviewedAt": "2026-12-30T00:36:34.550Z",
+  "releaseAt": "2027-01-28T16:19:48.000Z",
+  "contentSha256": "ee0330a28e0c692f4bfa7a58a14f184328dc32b7d02463f63bd96bac7058db31",
+  "bodyWords": 1075,
+  "sources": [
+    {
+      "name": "Adobe, Set overlay settings in Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/source-and-program-monitor-adjustments/set-overlay-settings.html",
+      "checkedAt": "2026-12-30T00:27:43.000Z",
+      "supports": "Safe margins can help check the position of titles within video frames."
+    },
+    {
+      "name": "W3C, Understanding Contrast Minimum",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum",
+      "checkedAt": "2026-12-30T00:27:39.000Z",
+      "supports": "Legibility depends on contrast between text and its background."
+    },
+    {
+      "name": "Shotcut, Keyboard Shortcut Reference",
+      "url": "https://shotcut.org/howtos/keyboard-shortcuts/",
+      "checkedAt": "2026-12-29T23:54:02.000Z",
+      "supports": "Default previous and next frame shortcuts in Shotcut, with other playback and navigation keys."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Independent local editing example. Frame counts are illustrative and include the fade.",
+    "wordCount": 1075
+  },
+  "readerTask": "Where should a title end when the first meaningful action starts almost immediately?",
+  "illustration": {
+    "path": "public/assets/editorial-playbox-opening-title-timing.webp",
+    "sha256": "96b7cbb3a2fc5cec7522df3ce27d93705770adb83afe8967e9e8d62a5b17236a",
+    "alt": "At 30 frames per second, the first 60 frames contain six frames in, 39 full strength, nine out and six without a title.",
+    "originalSha256": "84fc57b42f17fd5d5bddb65880d7e8b1ccd0b234a31fc9af57a96cdd57306db5"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}

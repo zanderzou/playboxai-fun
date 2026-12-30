@@ -787,6 +787,140 @@
       ],
       "observations": [],
       "certificateDigest": "3341329eadc127ef4e28aeed573658d5db99e5510bd078ac5009312559994f37"
+    },
+    "playbox-opening-title-timing": {
+      "schemaVersion": 1,
+      "domain": "playboxai.fun",
+      "slug": "playbox-opening-title-timing",
+      "order": 16,
+      "releaseAt": "2027-01-28T16:19:48.000Z",
+      "activationAt": "2027-01-28T16:19:48.000Z",
+      "contentSha256": "ee0330a28e0c692f4bfa7a58a14f184328dc32b7d02463f63bd96bac7058db31",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-30T00:36:34.550Z",
+      "factsCheckedAt": "2026-12-30T00:36:34.550Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Adobe, Set overlay settings in Premiere",
+          "url": "https://helpx.adobe.com/premiere/desktop/get-started/source-and-program-monitor-adjustments/set-overlay-settings.html",
+          "checkedAt": "2026-12-30T00:27:43.000Z",
+          "supports": "Safe margins can help check the position of titles within video frames.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/playbox-opening-title-timing.json",
+              "sha256": "175a66850e6c7100ce4fb30e3ffd0fd466ed627bbd506eb1aec24de9b6ed4b87"
+            }
+          ]
+        },
+        {
+          "name": "W3C, Understanding Contrast Minimum",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum",
+          "checkedAt": "2026-12-30T00:27:39.000Z",
+          "supports": "Legibility depends on contrast between text and its background.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/playbox-opening-title-timing.json",
+              "sha256": "175a66850e6c7100ce4fb30e3ffd0fd466ed627bbd506eb1aec24de9b6ed4b87"
+            }
+          ]
+        },
+        {
+          "name": "Shotcut, Keyboard Shortcut Reference",
+          "url": "https://shotcut.org/howtos/keyboard-shortcuts/",
+          "checkedAt": "2026-12-29T23:54:02.000Z",
+          "supports": "Default previous and next frame shortcuts in Shotcut, with other playback and navigation keys.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/playbox-opening-title-timing.json",
+              "sha256": "175a66850e6c7100ce4fb30e3ffd0fd466ed627bbd506eb1aec24de9b6ed4b87"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "731b44683f429aee4e31601fab7222d3bd6745b9d4b859f4e918355c8d57186a"
+    },
+    "playbox-hard-cut-cross-dissolve-time": {
+      "schemaVersion": 1,
+      "domain": "playboxai.fun",
+      "slug": "playbox-hard-cut-cross-dissolve-time",
+      "order": 17,
+      "releaseAt": "2027-02-04T16:19:48.000Z",
+      "activationAt": "2027-02-04T16:19:48.000Z",
+      "contentSha256": "4d74ef5b55bf44c557e1ca307e30246c82da2cf97c6df7c82d975d2898645c39",
+      "skill": {
+        "name": "write-tested-seo",
+        "version": "1.5"
+      },
+      "reviewStandard": "portfolio-basic-quality-20261027",
+      "status": "validated",
+      "reviewedAt": "2026-12-30T00:36:34.665Z",
+      "factsCheckedAt": "2026-12-30T00:36:34.665Z",
+      "editorialReview": {
+        "readable": true,
+        "useful": true,
+        "factual": true,
+        "experienceClaims": "none",
+        "note": "Reviewed as a source-supported informational guide."
+      },
+      "officialSources": [
+        {
+          "name": "Adobe, Video transitions",
+          "url": "https://www.adobe.com/creativecloud/video/discover/video-transitions",
+          "checkedAt": "2026-12-30T00:20:36.000Z",
+          "supports": "A cut or a dissolve can connect scenes and suggest changes in time.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/playbox-hard-cut-cross-dissolve-time.json",
+              "sha256": "a0ebf12d90e59e0a74680594fc7bed69d15b90e1a9aaf4a79b0140edea2d1fae"
+            }
+          ]
+        },
+        {
+          "name": "Adobe, Cross dissolves",
+          "url": "https://www.adobe.com/uk/creativecloud/video/discover/video-cross-dissolve.html",
+          "checkedAt": "2026-12-30T00:20:36.000Z",
+          "supports": "A cross dissolve blends two shots over a time interval.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/playbox-hard-cut-cross-dissolve-time.json",
+              "sha256": "a0ebf12d90e59e0a74680594fc7bed69d15b90e1a9aaf4a79b0140edea2d1fae"
+            }
+          ]
+        },
+        {
+          "name": "Adobe, Continuity editing in film",
+          "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+          "checkedAt": "2026-12-29T23:54:02.000Z",
+          "supports": "Maintaining spatial relationships and readable action across shots.",
+          "status": "content-retrieved",
+          "evidence": [
+            {
+              "path": "private-editorial-evidence/20261229-two-guides/playbox-hard-cut-cross-dissolve-time.json",
+              "sha256": "a0ebf12d90e59e0a74680594fc7bed69d15b90e1a9aaf4a79b0140edea2d1fae"
+            }
+          ]
+        }
+      ],
+      "observations": [],
+      "certificateDigest": "bc534e00211c85eba2517bccfcc6c1af276f864881ca892de8ab237dfb2ee90a"
     }
   },
   "activationReceipts": {

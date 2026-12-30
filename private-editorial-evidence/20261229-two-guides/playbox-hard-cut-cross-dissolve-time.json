@@ -1,0 +1,41 @@
+{
+  "domain": "playboxai.fun",
+  "slug": "playbox-hard-cut-cross-dissolve-time",
+  "reviewedAt": "2026-12-30T00:36:34.665Z",
+  "releaseAt": "2027-02-04T16:19:48.000Z",
+  "contentSha256": "4d74ef5b55bf44c557e1ca307e30246c82da2cf97c6df7c82d975d2898645c39",
+  "bodyWords": 1060,
+  "sources": [
+    {
+      "name": "Adobe, Video transitions",
+      "url": "https://www.adobe.com/creativecloud/video/discover/video-transitions",
+      "checkedAt": "2026-12-30T00:20:36.000Z",
+      "supports": "A cut or a dissolve can connect scenes and suggest changes in time."
+    },
+    {
+      "name": "Adobe, Cross dissolves",
+      "url": "https://www.adobe.com/uk/creativecloud/video/discover/video-cross-dissolve.html",
+      "checkedAt": "2026-12-30T00:20:36.000Z",
+      "supports": "A cross dissolve blends two shots over a time interval."
+    },
+    {
+      "name": "Adobe, Continuity editing in film",
+      "url": "https://www.adobe.com/creativecloud/video/hub/ideas/what-is-continuity-editing-in-film.html",
+      "checkedAt": "2026-12-29T23:54:02.000Z",
+      "supports": "Maintaining spatial relationships and readable action across shots."
+    }
+  ],
+  "editorialReview": {
+    "standard": "portfolio-basic-quality-20261027",
+    "notes": "Fictional sign painter exercise with timing, overlap and a separate supporting insert.",
+    "wordCount": 1060
+  },
+  "readerTask": "Which transition makes a jump forward in time clear without making two images look like one?",
+  "illustration": {
+    "path": "public/assets/editorial-playbox-hard-cut-cross-dissolve-time.webp",
+    "sha256": "41162f1a0a167d3f037f820196fb05e81f365239a2a806c723451567b9b92a37",
+    "alt": "The hard cut jumps from morning to evening in one step. A dissolve has an interval when both shots are visible.",
+    "originalSha256": "f8ef3a27350dd117fdc6f1278aea3207d6f201b4986a6ac1c2caf77e3cfd355c"
+  },
+  "experienceClaims": "Source-supported informational guide. No account-level testing claim."
+}
